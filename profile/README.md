@@ -27,9 +27,7 @@ We’re a small, focused dev team collaborating on long-term projects.
 |----|--------|
 | Project Lead | [trulyno](https://github.com/trulyno) |
 | Developers | [UltraPuPower](https://github.com/orgs/UltraPuPower), [CosmicEcl07](https://github.com/CosmicEcl07), [Crazyman503](https://github.com/Crazyman503), [Kolja](https://github.com/ko-lja), [Luzifer Senpai](https://github.com/LuziferSenpai), [n1xx1](https://github.com/n1xx1) |
-| Helpers | [Waaaly12](https://github.com/Waaaly12), [AdamAved](https://github.com/AdamAved), [NerdySpider](https://github.com/NerdySpider), [TYR_dev](https://github.com/TYR-devMC) |
-
-Thank you [KillLaAqua](https://github.com/KillLaAqua) and [stellaurora](https://github.com/stellaurora) for all your contributions!
+| Helpers | [Waaaly12](https://github.com/Waaaly12), [AdamAved](https://github.com/AdamAved), [NerdySpider](https://github.com/NerdySpider), [TYR_dev](https://github.com/TYR-devMC), [StealthGamer800](https://github.com/StealthGamer800), [jack-lund](https://github.com/jack-lund), [torsina](https://github.com/torisna) |
 
 ---
 
